@@ -3,7 +3,7 @@ default_language_version:
 
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v4.4.0
+    rev: f71fa2c1f9cf5cb705f73dffe4b21f7c61470ba9 # v4.4.0
     hooks:
       - id: check-added-large-files
       - id: check-byte-order-marker
@@ -19,7 +19,7 @@ repos:
         args: ['--fix=lf']
       - id: trailing-whitespace
   - repo: https://github.com/codespell-project/codespell
-    rev: v2.2.2
+    rev: 055cb2a9bc1e98a9800a352c53c38a50faf62dc3 # v2.2.2
     hooks:
       - id: codespell
         args: ['--ignore-words-list', 'crate']
